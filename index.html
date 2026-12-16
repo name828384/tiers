@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MidasTiers — PvP Leaderboard</title><link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="./"><span class="crown">♛</span> MIDAS<span>TIERS</span></a>
+  <nav><a class="active" href="#leaderboard">Leaderboard</a><a href="#about">О проекте</a></nav>
+  <div class="account" id="account"><button class="btn outline" id="authOpen">Войти / Регистрация</button></div>
+</header>
+<main>
+<section class="hero">
+  <div class="eyebrow">MINECRAFT PVP RANKING</div>
+  <h1>PROVE YOUR <span>SKILL.</span></h1>
+  <p>Рейтинг игроков и PvP-тиры сообщества MidasTiers.</p>
+  <div class="hero-actions"><a class="btn gold" href="#leaderboard">Открыть рейтинг</a><button class="btn outline" id="applyOpen">Зарегистрировать игрока</button></div>
+</section>
+<section id="leaderboard" class="section">
+  <div class="section-head"><div><div class="eyebrow">GLOBAL RANKING</div><h2>Leaderboard</h2></div><input id="search" placeholder="Поиск игрока..." autocomplete="off"></div>
+  <div class="table-wrap"><table><thead><tr><th>#</th><th>ИГРОК</th><th>РЕГИОН</th><th>ТИРЫ</th><th>DISCORD</th></tr></thead><tbody id="players"><tr><td colspan="5" class="empty">Подключение рейтинга...</td></tr></tbody></table></div>
+  <p class="hint">Тиры отображаются после того, как тестер или администратор внесёт результат.</p>
+</section>
+<section id="about" class="about"><div class="eyebrow">ABOUT MIDASTIERS</div><h2>Твой скилл. Твой рейтинг.</h2><p>MidasTiers — независимый Minecraft PvP tier list.</p></section>
+</main>
+<footer>© <span id="year"></span> MIDASTIERS · COMMUNITY PROJECT</footer>
+
+<div class="modal hidden" id="authModal"><div class="modal-card">
+<button class="close" data-close>×</button><div class="eyebrow">MIDASTIERS ACCOUNT</div><h2 id="authTitle">Регистрация игрока</h2>
+<div class="auth-tabs"><button class="btn gold" id="showRegister" type="button">Регистрация</button><button class="btn outline" id="showLogin" type="button">Вход</button></div>
+<form id="registerForm">
+  <input name="email" type="email" placeholder="Электронная почта" required autocomplete="email">
+  <input name="password" type="password" placeholder="Пароль (от 6 символов)" minlength="6" required autocomplete="new-password">
+  <input name="minecraftName" placeholder="Minecraft ник" maxlength="16" required>
+  <input name="discord" placeholder="Discord (необязательно)">
+  <select name="region"><option value="EU">EU</option><option value="NA">NA</option><option value="AS">AS</option><option value="OC">OC</option><option value="SA">SA</option></select>
+  <button class="btn gold">Создать аккаунт игрока</button>
+</form>
+<form id="loginForm" class="hidden">
+  <input name="email" type="email" placeholder="Электронная почта" required autocomplete="email">
+  <input name="password" type="password" placeholder="Пароль" required autocomplete="current-password">
+  <button class="btn gold">Войти</button><button class="btn outline" id="resetPassword" type="button">Забыли пароль?</button>
+</form>
+<div id="authMsg" class="message" aria-live="polite"></div><p class="hint">После регистрации подтверди адрес почты по ссылке из письма. Подтверждённый игрок появится в общем рейтинге.</p>
+</div></div>
+<div class="modal hidden" id="applyModal"><div class="modal-card">
+<button class="close" data-close>×</button><div class="eyebrow">PLAYER REGISTRATION</div><h2>Регистрация игрока</h2>
+<p>Создай аккаунт через почту, чтобы попасть в общий рейтинг MidasTiers.</p><button class="btn gold" id="applyAuth">Перейти к регистрации</button>
+</div></div>
+<div class="modal hidden" id="profileModal"><div class="modal-card"><button class="close" data-close>×</button><div id="profileContent"></div></div></div>
+<script type="module" src="./app.js"></script>
+</body></html>

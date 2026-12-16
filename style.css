@@ -1,0 +1,28 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap');
+:root{--bg:#090909;--panel:#11110f;--line:#28251c;--gold:#d8aa43;--gold2:#f2d18a;--muted:#96928a;--white:#f6f3eb}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 50% -20%,#2a2110 0,transparent 42%),var(--bg);color:var(--white);font-family:'DM Sans',sans-serif}
+.topbar{height:76px;padding:0 6vw;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #252117;background:#090909d9;position:sticky;top:0;z-index:5;backdrop-filter:blur(12px)}
+.brand{font:700 20px 'Space Grotesk';letter-spacing:2px;color:white;text-decoration:none}.brand span:last-child{color:var(--gold)}.crown{color:var(--gold);font-size:27px;margin-right:8px}
+nav{display:flex;gap:32px}nav a{color:#aaa;text-decoration:none;font-size:13px}nav a:hover,nav .active{color:var(--gold2)}
+.btn{border:0;border-radius:8px;padding:12px 18px;font-weight:800;font-size:12px;letter-spacing:.5px;cursor:pointer;text-decoration:none;display:inline-flex;justify-content:center;align-items:center}
+.gold{background:linear-gradient(135deg,#f0ce7e,#bd8528);color:#171108;box-shadow:0 5px 25px #c38d3025}.outline{background:transparent;color:var(--gold2);border:1px solid #8a692f}
+.hero{min-height:440px;padding:105px 20px 90px;text-align:center;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.eyebrow{font-size:10px;letter-spacing:3px;color:var(--gold);font-weight:800}.hero h1{font:700 clamp(42px,8vw,78px)/1 'Space Grotesk';letter-spacing:-3px;margin:20px 0}.hero h1 span{color:var(--gold)}
+.hero p,.about p{color:var(--muted);font-size:14px}.hero-actions{display:flex;gap:12px;margin-top:24px}
+.section{max-width:1120px;margin:0 auto;padding:55px 24px 80px}.section-head{display:flex;justify-content:space-between;align-items:end;margin-bottom:25px}
+.section h2,.about h2,.modal h2{font:700 32px 'Space Grotesk';margin:8px 0 0}
+#search,input,select{background:#0b0b0a;border:1px solid #353127;border-radius:7px;color:white;padding:12px 14px;outline:none}#search{width:230px}
+.table-wrap{border:1px solid var(--line);border-radius:12px;overflow:auto;background:#0e0e0d}table{width:100%;border-collapse:collapse;min-width:650px}
+th{text-align:left;color:#817b6e;font-size:10px;letter-spacing:1.5px;padding:17px 20px;background:#15140f}td{padding:16px 20px;border-top:1px solid #24221b;font-size:13px;color:#d8d4ca}
+tbody tr{cursor:pointer}tbody tr:hover{background:#17150f}.rank{color:var(--gold);font-weight:800}.player-cell{display:flex;align-items:center;gap:12px;font-weight:700}
+.head{width:34px;height:34px;border-radius:8px;background:#29251b;object-fit:cover}.tag{display:inline-block;padding:5px 8px;margin:2px;border-radius:5px;background:#292214;color:#f0c66c;font-size:10px;font-weight:800}
+.discord-name{color:#a9a4f6}.empty{text-align:center;color:#817b6e;padding:40px}.hint{font-size:11px;color:#716d64}
+.about{text-align:center;padding:65px 20px 95px;border-top:1px solid #201e18}.about h2{font-size:30px}
+footer{text-align:center;padding:25px;color:#6c675d;border-top:1px solid #201e18;font-size:10px;letter-spacing:2px}
+.modal{position:fixed;inset:0;background:#000c;z-index:10;display:flex;align-items:center;justify-content:center;padding:20px}.hidden{display:none!important}
+.modal-card{position:relative;width:min(440px,100%);background:#12110e;border:1px solid #574323;border-radius:15px;padding:32px;box-shadow:0 20px 80px #000}.close{position:absolute;right:17px;top:12px;background:none;border:0;color:#aaa;font-size:27px;cursor:pointer}
+.modal-card p{color:#918b7f;font-size:12px}.auth-tabs{display:flex;gap:8px;margin:18px 0 8px}.auth-tabs .btn{flex:1}
+.modal form{display:flex;flex-direction:column;gap:10px;margin-top:14px}.modal form input,.modal form select{width:100%}.modal form .btn{width:100%}
+.message{font-size:12px;color:var(--gold2);margin-top:12px;min-height:16px}.profile-head{display:flex;gap:18px;align-items:center}.profile-head img{width:80px;height:80px;object-fit:cover;border-radius:12px;background:#252015}
+.profile-tiers{margin-top:20px;display:flex;flex-wrap:wrap;gap:8px}.account{display:flex;align-items:center;gap:12px}.account-email{font-size:11px;color:#c9b36f;max-width:160px;overflow:hidden;text-overflow:ellipsis}
+@media(max-width:650px){.topbar{padding:0 18px}nav{display:none}.hero{min-height:380px}.section-head{align-items:flex-start;gap:15px;flex-direction:column}#search{width:100%}.modal-card{padding:25px 20px}.account-email{max-width:90px}}
